@@ -139,7 +139,7 @@ npm start
 
 ## 📸 Demo
 
-*Add screenshots or screen recordings here (optional but recommended for better presentation).*
+<img width="1907" height="887" alt="image" src="https://github.com/user-attachments/assets/fcdd9310-5165-432a-bab6-a7b96155e7b6" />
 
 ---
 
